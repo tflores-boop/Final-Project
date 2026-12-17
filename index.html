@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SCARCE — Own what few can</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <nav class="fade-in">
+        <div class="logo">SCARCE</div>
+        <button class="btn-accent">Get early access</button>
+    </nav>
+
+    <header class="fade-in">
+        <p class="tagline">Limited-edition drops</p>
+        <h1>Own what <span class="highlight">few</span> can.</h1>
+        <p class="hero-desc">
+            Scarce releases small-batch, numbered products from independent makers. When a drop sells out, it never comes back.
+        </p>
+        <button class="btn-primary">Join the next drop</button>
+        <button class="btn-secondary">See how it works</button>
+    </header>
+
+    <section class="fade-in" id="live-drop">
+        <div class="drop-card">
+            <div class="drop-header">
+                <span class="drop-title">DROP 07 · LIVE</span>
+                <span class="drop-status">83 of 100 claimed</span>
+            </div>
+            <div class="progress-bar">
+                <div class="progress-fill"></div>
+            </div>
+            <div class="drop-sub">
+                <span>Only 17 numbered pieces left</span>
+                <span>Ends in</span>
+            </div>
+            <div class="countdown">
+                <div class="time-block">
+                    <div class="time-num" id="days">05</div>
+                    <div class="time-label">days</div>
+                </div>
+                <div class="time-block">
+                    <div class="time-num" id="hours">02</div>
+                    <div class="time-label">hrs</div>
+                </div>
+                <div class="time-block">
+                    <div class="time-num" id="minutes">59</div>
+                    <div class="time-label">min</div>
+                </div>
+                <div class="time-block">
+                    <div class="time-num" id="seconds">49</div>
+                    <div class="time-label">sec</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="fade-in">
+        <h2>Why Scarce</h2>
+        <div class="dot-pattern" id="dotPattern"></div>
+    </section>
+
+    <section class="fade-in">
+        <div class="feature-card">
+            <div class="number">01</div>
+            <h3>Truly limited</h3>
+            <p>Every drop has a fixed count. Each piece is numbered and verified.</p>
+        </div>
+        <div class="feature-card">
+            <div class="number">02</div>
+            <h3>Independent makers</h3>
+            <p>Curated craftspeople, not factories. You get the story behind each piece.</p>
+        </div>
+        <div class="feature-card">
+            <div class="number">03</div>
+            <h3>Fair access</h3>
+            <p>Early-access members get first claim, with one per person to beat the bots.</p>
+        </div>
+        <div class="feature-card">
+            <div class="number">04</div>
+            <h3>Authenticity guaranteed</h3>
+            <p>Every piece ships with a certificate you can show or resell.</p>
+        </div>
+    </section>
+
+    <section class="fade-in" id="how-it-works">
+        <h2 style="margin-top: 80px;">Three steps</h2>
+        <div class="step-card">
+            <div class="number">1</div>
+            <h3>Join</h3>
+            <p>Get early access and a heads-up before each drop.</p>
+        </div>
+        <div class="step-card">
+            <div class="number">2</div>
+            <h3>Claim</h3>
+            <p>Reserve your numbered piece before the countdown ends.</p>
+        </div>
+        <div class="step-card">
+            <div class="number">3</div>
+            <h3>Own</h3>
+            <p>Receive it with your certificate. Then it's gone for good.</p>
+        </div>
+    </section>
+
+    <section class="cta-section fade-in">
+        <h2>Don't miss the next one.</h2>
+        <p style="margin-bottom: 24px;">Early-access members see every drop first.</p>
+        <button class="btn-accent">Get early access</button>
+    </section>
+
+    <div class="access-modal" id="accessModal" aria-hidden="true">
+        <div class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+            <div class="modal-top">
+                <span class="drop-title">SCARCE · EARLY ACCESS</span>
+                <button class="modal-close" id="closeModal" aria-label="Close dialog">×</button>
+            </div>
+            <h2 id="modalTitle">Get in before the drop.</h2>
+            <p>Leave your email to join the early-access list for upcoming limited releases.</p>
+            <form id="accessForm">
+                <input id="accessEmail" type="email" placeholder="Your email address" autocomplete="email" required>
+                <button class="btn-primary" type="submit">Request early access</button>
+            </form>
+            <div class="modal-message" id="modalMessage" role="status" aria-live="polite"></div>
+        </div>
+    </div>
+
+    <footer>
+        <p>© 2026 Scarce</p>
+        <div class="footer-links">
+            <a href="mailto:hello@scarce.co">hello@scarce.co</a>
+            <a href="#">+1 (555) 010-0</a>
+            <a href="#">@scarce</a>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
